@@ -1,0 +1,14 @@
+"""
+Example queries for testing the G.O.A.T research agent.
+One query per line.
+"""
+What are the key architectural innovations in Transformer models from 2023-2025?
+How do Mixture of Experts (MoE) systems improve efficiency in large language models?
+What is the current state of sparse attention mechanisms in neural networks?
+Compare the performance characteristics of different vision transformer architectures.
+What are the latest approaches to reducing hallucinations in large language models?
+How do multi-modal models combine vision and language understanding?
+What is the impact of parameter efficiency techniques on model performance?
+What are the recent advances in in-context learning and few-shot learning?
+How do retrieval-augmented generation systems improve factual accuracy?
+What are the theoretical foundations and practical applications of neural scaling laws?
